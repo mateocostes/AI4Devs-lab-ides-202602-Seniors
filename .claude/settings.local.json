@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx prisma:*)",
+      "Bash(node -e \"const { PrismaClient } = require\\(''@prisma/client''\\); const p = new PrismaClient\\(\\); console.log\\(''Prisma models:'', Object.keys\\(p\\).filter\\(k => !k.startsWith\\(''_''\\) && !k.startsWith\\(''$''\\)\\)\\)\")",
+      "Bash(tasklist)",
+      "Bash(npx jest:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(\"/c/Users/Usuario/Desktop/IA4Devs/AI4Devs-lab-ides-202602-Seniors/frontend/.env\")",
+      "Bash(\"/c/Users/Usuario/Desktop/IA4Devs/AI4Devs-lab-ides-202602-Seniors/frontend/src/tests/__mocks__/styleMock.js\")",
+      "Bash(echo \"module.exports = ''test-file-stub'';\")",
+      "Bash(\"/c/Users/Usuario/Desktop/IA4Devs/AI4Devs-lab-ides-202602-Seniors/frontend/src/tests/__mocks__/fileMock.js\")",
+      "Bash(timeout 5 npx ts-node src/index.ts)",
+      "Bash(npm run:*)",
+      "Bash(docker-compose ps:*)"
+    ]
+  }
+}
